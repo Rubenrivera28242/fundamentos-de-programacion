@@ -21,16 +21,16 @@ print(df.columns)
 print("-"*50)
 
 print("="*50)
-df.isnull().sum()
+print(df.isnull().sum())
 
 print("="*50)
-df.shape #filas columnas
+print(df.shape)  # filas, columnas
 
 print("="*50)
-df['Raza']
+print(df['Raza'])
 
 print("="*50)
-df[['Raza','Especie']]
+print(df[['Raza','Especie']])
 
 print("="*50)
-df[df['Raza'] =='Criollo']
+print(df[df['Raza'] == 'Criollo'])
